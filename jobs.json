@@ -1,19 +1,19 @@
 [
  {
+  "company": "Oracle",
+  "title": "Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
+  "location": "Nashville, TN, United States",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350824",
+  "kind": "Entry Level",
+  "first_seen": "2026-11-29"
+ },
+ {
   "company": "Netflix",
   "title": "Software Engineer Intern - Summer 2027",
   "location": "Los Gatos,California,United States of America",
   "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
   "kind": "Internship",
   "first_seen": "2026-11-29"
- },
- {
-  "company": "Oracle",
-  "title": "Support Engineer 1",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351449",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-28"
  },
  {
   "company": "Netflix",
@@ -72,14 +72,6 @@
   "first_seen": "2026-11-26"
  },
  {
-  "company": "Oracle",
-  "title": "Junior Software Engineer, AI Services",
-  "location": "BRNO, Czech Republic",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/351691",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-26"
- },
- {
   "company": "Amazon",
   "title": "Operations Engineering Intern -  start date Q1 2027 ",
   "location": "LU, Luxembourg",
@@ -129,25 +121,9 @@
  },
  {
   "company": "Amazon",
-  "title": "Software Development Engineer Intern, Amazon Leo - Summer 2027 (USA)",
-  "location": "US, WA, Redmond",
-  "url": "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
-  "kind": "Internship",
-  "first_seen": "2026-11-24"
- },
- {
-  "company": "Amazon",
   "title": "Software Development Engineer Intern - 2027, Beijing",
   "location": "CN, 11, Beijing",
   "url": "https://www.amazon.jobs/en/jobs/10612415/software-development-engineer-intern-2027-beijing",
-  "kind": "Internship",
-  "first_seen": "2026-11-24"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
-  "location": "US, WA, Seattle",
-  "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
   "kind": "Internship",
   "first_seen": "2026-11-24"
  },
