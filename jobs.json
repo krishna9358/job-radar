@@ -1,19 +1,51 @@
 [
  {
-  "company": "Oracle",
-  "title": "Support Engineer 1",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/349175",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-01"
+  "company": "Robinhood",
+  "title": "Software Engineering Intern, iOS (Summer 2027)",
+  "location": "Menlo Park, CA",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+  "kind": "Internship",
+  "first_seen": "2026-12-02"
  },
  {
   "company": "Oracle",
-  "title": "Spring 2027 Start - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
-  "location": "Nashville, TN, United States",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350824",
+  "title": "Support Engineer 1",
+  "location": "Kansas City, MO, United States",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/345427",
   "kind": "Entry Level",
-  "first_seen": "2026-12-01"
+  "first_seen": "2026-12-02"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer Intern, Amazon Leo - Summer 2027 (USA)",
+  "location": "US, WA, Redmond",
+  "url": "https://www.amazon.jobs/en/jobs/10587999/software-development-engineer-intern-amazon-leo-summer-2027-usa",
+  "kind": "Internship",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
+  "location": "US, WA, Seattle",
+  "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
+  "kind": "Internship",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "company": "Amazon",
+  "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
+  "location": "US, OR, Umatilla",
+  "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
+  "kind": "Internship",
+  "first_seen": "2026-12-02"
+ },
+ {
+  "company": "Amazon",
+  "title": "Applied Scientist I, Print On Demand Science",
+  "location": "IN, KA, Bengaluru",
+  "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-02"
  },
  {
   "company": "Oracle",
@@ -38,38 +70,6 @@
   "url": "https://www.amazon.jobs/en/jobs/10616252/critical-infrastructure-engineer-intern-fielding-engineering",
   "kind": "Internship",
   "first_seen": "2026-11-30"
- },
- {
-  "company": "Netflix",
-  "title": "Software Engineer Intern - Summer 2027",
-  "location": "Los Gatos,California,United States of America",
-  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-  "kind": "Internship",
-  "first_seen": "2026-11-29"
- },
- {
-  "company": "Netflix",
-  "title": "Associate, Revenue Analytics Finance & Strategy - AI Automation",
-  "location": "Los Gatos,California,United States of America",
-  "url": "https://explore.jobs.netflix.net/careers/job/790317599353",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-28"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-28"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-28"
  },
  {
   "company": "Oracle",
@@ -186,16 +186,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer I, Backend (Streaming Infra)",
-  "location": "Remote Canada",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
+  "location": "Remote US",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
   "kind": "Entry Level",
   "first_seen": "2026-11-21"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer I, Backend (Streaming Infra)",
-  "location": "Remote US",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
+  "location": "Remote Canada",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
   "kind": "Entry Level",
   "first_seen": "2026-11-21"
  },
@@ -254,22 +254,6 @@
   "url": "https://www.amazon.jobs/en/jobs/10580013/software-development-engineer-i",
   "kind": "Entry Level",
   "first_seen": "2026-11-19"
- },
- {
-  "company": "Amazon",
-  "title": "Software Developer Intern, Field Innovation, Security Search and Observability (SSO)",
-  "location": "SG, Singapore",
-  "url": "https://www.amazon.jobs/en/jobs/10544261/software-developer-intern-field-innovation-security-search-and-observability-sso",
-  "kind": "Internship",
-  "first_seen": "2026-11-19"
- },
- {
-  "company": "Samsara",
-  "title": "Associate Sales Engineer, SE Desk- Mexico",
-  "location": "Remote - Mexico",
-  "url": "https://www.samsara.com/company/careers/roles/8353148?gh_jid=8353148",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-18"
  },
  {
   "company": "Oracle",
@@ -346,16 +330,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer I, Backend (Continuous Delivery)",
-  "location": "Remote US",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003",
+  "location": "Remote Canada",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8181185003",
   "kind": "Entry Level",
   "first_seen": "2026-11-12"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer I, Backend (Continuous Delivery)",
-  "location": "Remote Canada",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8181185003",
+  "location": "Remote US",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8181183003",
   "kind": "Entry Level",
   "first_seen": "2026-11-12"
  },
@@ -453,14 +437,6 @@
   "location": "Barcelona",
   "url": "https://stripe.com/jobs/search?gh_jid=8353516",
   "kind": "Entry Level",
-  "first_seen": "2026-11-06"
- },
- {
-  "company": "Samsara",
-  "title": "Software Engineering Internship - San Francisco ",
-  "location": "San Francisco - SF9",
-  "url": "https://www.samsara.com/company/careers/roles/8358786?gh_jid=8358786",
-  "kind": "Internship",
   "first_seen": "2026-11-06"
  },
  {
@@ -613,14 +589,6 @@
   "location": "Remote - US",
   "url": "https://www.samsara.com/company/careers/roles/7985175?gh_jid=7985175",
   "kind": "Entry Level",
-  "first_seen": "2026-11-03"
- },
- {
-  "company": "Rubrik",
-  "title": "Software Engineer (CPD) - Winter Intern",
-  "location": "Bangalore",
-  "url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
-  "kind": "Internship",
   "first_seen": "2026-11-03"
  },
  {
@@ -913,14 +881,6 @@
  },
  {
   "company": "Atlassian",
-  "title": "Associate Solutions Engineer - SMB+",
-  "location": "Manila - Philippines -   Manila,  1634 Philippines; Remote - Remote",
-  "url": "https://globalcareers-atlassian.icims.com/jobs/27724/associate-solutions-engineer---smb%2b/job",
-  "kind": "Entry Level",
-  "first_seen": "2026-10-24"
- },
- {
-  "company": "Atlassian",
   "title": "AI Demand Intelligence Intern, 2027 Summer U.S.",
   "location": "San Francisco - United States -   San Francisco, California 94104 United States; Remote - Remote",
   "url": "https://careers-americas.icims.com/jobs/26843/ai-demand-intelligence-intern%2c-2027-summer-u.s./job",
@@ -1180,14 +1140,6 @@
   "title": "2027 Software Dev Engineer Intern - ZAF",
   "location": "ZA, Cape Town",
   "url": "https://www.amazon.jobs/en/jobs/10576864/2027-software-dev-engineer-intern-zaf",
-  "kind": "Internship",
-  "first_seen": "2026-10-13"
- },
- {
-  "company": "Amazon",
-  "title": "2027 Business Developer Intern, Amazon Payments",
-  "location": "ZA, Cape Town",
-  "url": "https://www.amazon.jobs/en/jobs/10576785/2027-business-developer-intern-amazon-payments",
   "kind": "Internship",
   "first_seen": "2026-10-13"
  },
@@ -1730,16 +1682,16 @@
  {
   "company": "Scale AI",
   "title": "Software Engineer - New Grad",
-  "location": "Doha, Qatar ",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
+  "location": "London, UK",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
   "kind": "New Grad",
   "first_seen": "2026-09-14"
  },
  {
   "company": "Scale AI",
   "title": "Software Engineer - New Grad",
-  "location": "London, UK",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+  "location": "Doha, Qatar ",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
   "kind": "New Grad",
   "first_seen": "2026-09-14"
  },
@@ -1812,14 +1764,6 @@
   "title": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
   "location": "Toronto, Canada",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
-  "kind": "Internship",
-  "first_seen": "2026-09-11"
- },
- {
-  "company": "Lyft",
-  "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767726002?gh_jid=8767726002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
@@ -1970,16 +1914,16 @@
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Madrid, Spain",
-  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+  "location": "Paris, France",
+  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Paris, France",
-  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+  "location": "Madrid, Spain",
+  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
@@ -2010,16 +1954,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+  "location": "Bucharest",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130922",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Bucharest",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130922",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
@@ -2058,16 +2002,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "San Francisco, Seattle, New York",
-  "url": "https://stripe.com/jobs/search?gh_jid=8128744",
+  "location": "London",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130930",
   "kind": "New Grad",
   "first_seen": "2026-08-31"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "London",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130930",
+  "location": "San Francisco, Seattle, New York",
+  "url": "https://stripe.com/jobs/search?gh_jid=8128744",
   "kind": "New Grad",
   "first_seen": "2026-08-31"
  },
