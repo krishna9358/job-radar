@@ -1,5 +1,61 @@
 [
  {
+  "company": "Atlassian",
+  "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
+  "location": "San Francisco - United States -   San Francisco, California 94104 United States",
+  "url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
+  "kind": "Internship",
+  "first_seen": "2026-12-03"
+ },
+ {
+  "company": "Amazon",
+  "title": "\u3010Class of 2029 | Internship\u3011Operations Engineer Intern",
+  "location": "JP, 13, Tokyo",
+  "url": "https://www.amazon.jobs/en/jobs/10618656/class-of-2029-internship-operations-engineer-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-03"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
+  "location": "US, CA, Sunnyvale",
+  "url": "https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-03"
+ },
+ {
+  "company": "Amazon",
+  "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
+  "location": "MY, 15, Kuala Lumpur",
+  "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
+  "kind": "Internship",
+  "first_seen": "2026-12-03"
+ },
+ {
+  "company": "Amazon",
+  "title": "Applied Scientist, Mobile Manipulation Robotics (I/O)",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10619623/applied-scientist-mobile-manipulation-robotics-i-o",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-03"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer Intern - Machine Learning (Summer 2027), Early Career",
+  "location": "San Francisco, California, United States",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
+  "kind": "Internship",
+  "first_seen": "2026-12-03"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer I, Fullstack (Disputes Platform)",
+  "location": "Remote US",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-03"
+ },
+ {
   "company": "Robinhood",
   "title": "Software Engineering Intern, iOS (Summer 2027)",
   "location": "Menlo Park, CA",
@@ -28,14 +84,6 @@
   "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
   "location": "US, WA, Seattle",
   "url": "https://www.amazon.jobs/en/jobs/10567914/software-development-engineer-intern-embedded-systems-summer-2027-usa",
-  "kind": "Internship",
-  "first_seen": "2026-12-02"
- },
- {
-  "company": "Amazon",
-  "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - West Coast",
-  "location": "US, OR, Umatilla",
-  "url": "https://www.amazon.jobs/en/jobs/10605132/data-center-infrastructure-engineer-intern-summer-2027-west-coast",
   "kind": "Internship",
   "first_seen": "2026-12-02"
  },
@@ -169,14 +217,6 @@
  },
  {
   "company": "Amazon",
-  "title": "Data Scientist I 6M Intern",
-  "location": "IN, TN, Chennai",
-  "url": "https://www.amazon.jobs/en/jobs/10443572/data-scientist-i-6m-intern",
-  "kind": "Internship",
-  "first_seen": "2026-11-24"
- },
- {
-  "company": "Amazon",
   "title": "Applied Scientist, Mobile Manipulation Robotics (I/O)",
   "location": "US, MA, North Reading",
   "url": "https://www.amazon.jobs/en/jobs/10594933/applied-scientist-mobile-manipulation-robotics-i-o",
@@ -186,16 +226,16 @@
  {
   "company": "Affirm",
   "title": "Software Engineer I, Backend (Streaming Infra)",
-  "location": "Remote US",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
+  "location": "Remote Canada",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
   "kind": "Entry Level",
   "first_seen": "2026-11-21"
  },
  {
   "company": "Affirm",
   "title": "Software Engineer I, Backend (Streaming Infra)",
-  "location": "Remote Canada",
-  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
+  "location": "Remote US",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8201469003",
   "kind": "Entry Level",
   "first_seen": "2026-11-21"
  },
@@ -214,14 +254,6 @@
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
   "kind": "Entry Level",
   "first_seen": "2026-11-20"
- },
- {
-  "company": "Oracle",
-  "title": "Support Engineer 1",
-  "location": "United States",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/346391",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-19"
  },
  {
   "company": "MongoDB",
@@ -256,22 +288,6 @@
   "first_seen": "2026-11-19"
  },
  {
-  "company": "Oracle",
-  "title": "Associate Support Engineer",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/343406",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-18"
- },
- {
-  "company": "Oracle",
-  "title": "Associate Support Engineer",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/343797",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-18"
- },
- {
   "company": "Atlassian",
   "title": "AI Buyer Journey Marketing Intern (GDC AI Lab), 2027 Summer U.S.",
   "location": "San Francisco - United States -   San Francisco, California 94104 United States; Remote - Remote",
@@ -288,26 +304,10 @@
   "first_seen": "2026-11-18"
  },
  {
-  "company": "Airbnb",
-  "title": "Software Engineering Intern (BS/MS)",
-  "location": "San Francisco, California",
-  "url": "https://careers.airbnb.com/positions/8360478?gh_jid=8360478",
-  "kind": "Internship",
-  "first_seen": "2026-11-18"
- },
- {
   "company": "Rubrik",
   "title": "Sales Engineering Intern (London), Summer 2027",
   "location": "London, England, UK",
   "url": "https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223",
-  "kind": "Internship",
-  "first_seen": "2026-11-17"
- },
- {
-  "company": "Amazon",
-  "title": "Ring - ASIC DV Engineer Intern",
-  "location": "GB, Cambridge",
-  "url": "https://www.amazon.jobs/en/jobs/10606931/ring-asic-dv-engineer-intern",
   "kind": "Internship",
   "first_seen": "2026-11-17"
  },
@@ -436,14 +436,6 @@
   "title": "Backend Engineer, Internationalisation",
   "location": "Barcelona",
   "url": "https://stripe.com/jobs/search?gh_jid=8353516",
-  "kind": "Entry Level",
-  "first_seen": "2026-11-06"
- },
- {
-  "company": "Samsara",
-  "title": "Security Operations Engineer I",
-  "location": "Remote - CA",
-  "url": "https://www.samsara.com/company/careers/roles/8353283?gh_jid=8353283",
   "kind": "Entry Level",
   "first_seen": "2026-11-06"
  },
@@ -642,16 +634,16 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "kind": "Internship",
   "first_seen": "2026-10-30"
  },
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "kind": "Internship",
   "first_seen": "2026-10-30"
  },
@@ -1169,7 +1161,7 @@
  },
  {
   "company": "Affirm",
-  "title": "IT Engineer Intern (Early Careers Summer 2027)",
+  "title": "IT Engineer Intern (Summer 2027), Early Career",
   "location": "San Francisco, California, United States",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003",
   "kind": "Internship",
@@ -1304,16 +1296,8 @@
   "first_seen": "2026-10-02"
  },
  {
-  "company": "Amazon",
-  "title": "Business Intelligence Engineer Intern Germany",
-  "location": "DE, Munich",
-  "url": "https://www.amazon.jobs/en/jobs/10567688/business-intelligence-engineer-intern-germany",
-  "kind": "Internship",
-  "first_seen": "2026-10-02"
- },
- {
   "company": "Affirm",
-  "title": "Software Engineer Intern (Summer 2027)",
+  "title": "Software Engineer Intern (Summer 2027), Early Career",
   "location": "San Francisco, California, United States",
   "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003",
   "kind": "Internship",
@@ -1682,16 +1666,16 @@
  {
   "company": "Scale AI",
   "title": "Software Engineer - New Grad",
-  "location": "London, UK",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
+  "location": "Doha, Qatar ",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
   "kind": "New Grad",
   "first_seen": "2026-09-14"
  },
  {
   "company": "Scale AI",
   "title": "Software Engineer - New Grad",
-  "location": "Doha, Qatar ",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730851005",
+  "location": "London, UK",
+  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730862005",
   "kind": "New Grad",
   "first_seen": "2026-09-14"
  },
@@ -1769,26 +1753,10 @@
  },
  {
   "company": "Lyft",
-  "title": "Software Engineer Intern, Backend (Summer 2027 - Montreal)",
-  "location": "Montreal, Canada",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796054002?gh_jid=8796054002",
-  "kind": "Internship",
-  "first_seen": "2026-09-11"
- },
- {
-  "company": "Lyft",
   "title": "Software Engineer Intern, Backend (Summer 2027 - Mexico)",
   "location": "Mexico City, Mexico",
   "url": "https://app.careerpuck.com/job-board/lyft/job/8767715002?gh_jid=8767715002",
   "kind": "Internship",
-  "first_seen": "2026-09-11"
- },
- {
-  "company": "Lyft",
-  "title": "D\u00e9veloppeur Logiciels (Stagiaire), Backend (l'\u00e9t\u00e9 2027 - Montreal)",
-  "location": "Montreal, Canada",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796052002?gh_jid=8796052002",
-  "kind": "Entry Level",
   "first_seen": "2026-09-11"
  },
  {
@@ -1914,16 +1882,16 @@
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Paris, France",
-  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+  "location": "Madrid, Spain",
+  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Madrid, Spain",
-  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+  "location": "Paris, France",
+  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
@@ -2088,30 +2056,6 @@
   "first_seen": "2026-08-18"
  },
  {
-  "company": "Samsara",
-  "title": "Associate Sales Engineer, SE Desk - TOLA",
-  "location": "Remote - LA; Remote - OK; Remote - TX",
-  "url": "https://www.samsara.com/company/careers/roles/7848363?gh_jid=7848363",
-  "kind": "Entry Level",
-  "first_seen": "2026-08-17"
- },
- {
-  "company": "Samsara",
-  "title": "Associate Sales Engineer, SE Desk - Northeast",
-  "location": "Remote - ME; Remote - NH; Remote - PA; Remote - VT",
-  "url": "https://www.samsara.com/company/careers/roles/7311741?gh_jid=7311741",
-  "kind": "Entry Level",
-  "first_seen": "2026-08-17"
- },
- {
-  "company": "Samsara",
-  "title": "Associate Sales Engineer, SE Desk - Mid West",
-  "location": "Remote - ME; Remote - NH; Remote - PA; Remote - VT",
-  "url": "https://www.samsara.com/company/careers/roles/7311761?gh_jid=7311761",
-  "kind": "Entry Level",
-  "first_seen": "2026-08-17"
- },
- {
   "company": "Palantir",
   "title": "Forward Deployed Software Engineer, New Grad - Commercial",
   "location": "Seoul, South Korea",
@@ -2126,14 +2070,6 @@
   "url": "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd",
   "kind": "Internship",
   "first_seen": "2026-08-10"
- },
- {
-  "company": "Samsara",
-  "title": "Associate Sales Engineer, SE Desk (French Bilingual)",
-  "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - PA; Remote - TX",
-  "url": "https://www.samsara.com/company/careers/roles/7624120?gh_jid=7624120",
-  "kind": "Entry Level",
-  "first_seen": "2026-08-07"
  },
  {
   "company": "Amazon",
