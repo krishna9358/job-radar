@@ -1,6 +1,22 @@
 [
  {
   "company": "Oracle",
+  "title": "Support Engineer 1",
+  "location": "Kansas City, MO, United States",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/345427",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-13"
+ },
+ {
+  "company": "Oracle",
+  "title": "February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
+  "location": "Nashville, TN, United States",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/346357",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-13"
+ },
+ {
+  "company": "Oracle",
   "title": "Junior Application Software EngineerJunior",
   "location": "BRNO, Czech Republic",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353649",
@@ -29,38 +45,6 @@
   "location": "United States",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353769",
   "kind": "Internship",
-  "first_seen": "2026-12-12"
- },
- {
-  "company": "Netflix",
-  "title": "Software Engineer Intern - Summer 2027",
-  "location": "Los Gatos,California,United States of America",
-  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-  "kind": "Internship",
-  "first_seen": "2026-12-12"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-12"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-12"
- },
- {
-  "company": "Amazon",
-  "title": "Applied Scientist I, Print On Demand Science",
-  "location": "IN, KA, Bengaluru",
-  "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science",
-  "kind": "Entry Level",
   "first_seen": "2026-12-12"
  },
  {
