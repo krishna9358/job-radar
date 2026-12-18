@@ -1,5 +1,21 @@
 [
  {
+  "company": "Amazon",
+  "title": "Software Development Engineer, ROBOTICS -  2027",
+  "location": "US, TX, Austin",
+  "url": "https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-18"
+ },
+ {
+  "company": "Amazon",
+  "title": "Operations Engineering Intern -  12 months, start date Q2 2027 ",
+  "location": "GB, London",
+  "url": "https://www.amazon.jobs/en/jobs/10541452/operations-engineering-intern-12-months-start-date-q2-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-18"
+ },
+ {
   "company": "Salesforce",
   "title": "Vaga Afirmativa para Pessoas com Defici\u00eancia (PcD) - Associate Demo Engineer",
   "location": "Brazil - Sao Paulo",
@@ -20,38 +36,6 @@
   "title": "Perfil T\u00e9cnico de MKT GTM Specialist \u2013 Junior Developer Relations",
   "location": "CIUDAD DE MEXICO, Mexico",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350324",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Netflix",
-  "title": "Software Engineer Intern - Summer 2027",
-  "location": "Los Gatos,California,United States of America",
-  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-  "kind": "Internship",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer I FTC",
-  "location": "IN, TS, Hyderabad",
-  "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc",
   "kind": "Entry Level",
   "first_seen": "2026-12-17"
  },
@@ -84,14 +68,6 @@
   "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
   "location": "US, TX, Austin",
   "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
-  "kind": "Internship",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Amazon",
-  "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-  "location": "IL, Tel Aviv",
-  "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
   "kind": "Internship",
   "first_seen": "2026-12-17"
  },
@@ -273,14 +249,6 @@
  },
  {
   "company": "Amazon",
-  "title": "Applied Scientist I, Worldwide Returns & Recommerce - Science ",
-  "location": "IN, TS, Hyderabad",
-  "url": "https://www.amazon.jobs/en/jobs/10606600/applied-scientist-i-worldwide-returns-recommerce-science",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-15"
- },
- {
-  "company": "Amazon",
   "title": "Applied Scientist I, Print On Demand Science",
   "location": "IN, KA, Bengaluru",
   "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science",
@@ -330,6 +298,14 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
+  "location": "Reykjav\u00edk",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+  "kind": "Internship",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "company": "Asana",
+  "title": "Software Engineer Intern",
   "location": "Vancouver, BC",
   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
   "kind": "Internship",
@@ -340,14 +316,6 @@
   "title": "Software Engineer Intern",
   "location": "Warsaw",
   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
-  "kind": "Internship",
-  "first_seen": "2026-12-11"
- },
- {
-  "company": "Asana",
-  "title": "Software Engineer Intern",
-  "location": "Reykjav\u00edk",
-  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -539,22 +507,6 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
@@ -572,6 +524,22 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
  },
@@ -1474,16 +1442,16 @@
  {
   "company": "Stripe",
   "title": "Data Analyst, Intern",
-  "location": "New York, Seattle, South San Francisco HQ",
-  "url": "https://stripe.com/jobs/search?gh_jid=8194291",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8194287",
   "kind": "Internship",
   "first_seen": "2026-10-01"
  },
  {
   "company": "Stripe",
   "title": "Data Analyst, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+  "location": "New York, Seattle, South San Francisco HQ",
+  "url": "https://stripe.com/jobs/search?gh_jid=8194291",
   "kind": "Internship",
   "first_seen": "2026-10-01"
  },
@@ -1630,14 +1598,6 @@
   "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8",
   "kind": "Internship",
   "first_seen": "2026-09-24"
- },
- {
-  "company": "Scale AI",
-  "title": "Software Engineer, Public Sector - New Grad",
-  "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
-  "kind": "New Grad",
-  "first_seen": "2026-09-23"
  },
  {
   "company": "Palantir",
@@ -1826,16 +1786,16 @@
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "New York, NY",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+  "location": "New York, NY",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
@@ -1930,16 +1890,16 @@
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Paris, France",
-  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+  "location": "Madrid, Spain",
+  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Madrid, Spain",
-  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+  "location": "Paris, France",
+  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
@@ -1953,14 +1913,6 @@
  },
  {
   "company": "Scale AI",
-  "title": "Software Engineering Intern (Summer 2027) ",
-  "location": "San Francisco, CA",
-  "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
-  "kind": "Internship",
-  "first_seen": "2026-09-04"
- },
- {
-  "company": "Scale AI",
   "title": "Software Engineer - New Grad",
   "location": "San Francisco, CA",
   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
@@ -1970,16 +1922,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Bucharest",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130922",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+  "location": "Bucharest",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130922",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
@@ -2233,6 +2185,14 @@
  },
  {
   "company": "Palantir",
+  "title": "Software Engineer, New Grad - Privacy & Civil Liberties Engineering",
+  "location": "New York, NY",
+  "url": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
+  "kind": "New Grad",
+  "first_seen": "2026-07-29"
+ },
+ {
+  "company": "Palantir",
   "title": "Software Engineer, New Grad - Infrastructure",
   "location": "New York, NY",
   "url": "https://jobs.lever.co/palantir/4abf26b4-795c-420a-bf22-1ab98db268b4",
@@ -2389,14 +2349,6 @@
   "location": "New York, NY",
   "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b",
   "kind": "Internship",
-  "first_seen": "2026-07-29"
- },
- {
-  "company": "Palantir",
-  "title": "Privacy & Civil Liberties Engineer - New Grad",
-  "location": "New York, NY",
-  "url": "https://jobs.lever.co/palantir/95e0d2b0-437a-4096-a5c6-0f247f426c90",
-  "kind": "New Grad",
   "first_seen": "2026-07-29"
  },
  {
