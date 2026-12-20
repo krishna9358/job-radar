@@ -25,33 +25,57 @@
  },
  {
   "company": "Amazon",
-  "title": "Software Development Engineer, ROBOTICS -  2027",
-  "location": "US, TX, Austin",
-  "url": "https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
-  "kind": "Entry Level",
+  "title": "Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
+  "kind": "Internship",
   "first_seen": "2026-12-20"
  },
  {
   "company": "Amazon",
   "title": "Software Development Engineer Intern, Amazon University Talent Acquisition ",
-  "location": "MX, DIF, Mexico City",
-  "url": "https://www.amazon.jobs/en/jobs/10574925/software-development-engineer-intern-amazon-university-talent-acquisition",
+  "location": "MX, Zapopan",
+  "url": "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition",
   "kind": "Internship",
   "first_seen": "2026-12-20"
  },
  {
   "company": "Amazon",
-  "title": "Operations Engineering Intern -  12 months, start date Q2 2027 ",
-  "location": "GB, London",
-  "url": "https://www.amazon.jobs/en/jobs/10541452/operations-engineering-intern-12-months-start-date-q2-2027",
+  "title": "Software Development Engineer Intern, Amazon University Talent Acquisition ",
+  "location": "BR, SP, Sao Paulo",
+  "url": "https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition",
   "kind": "Internship",
   "first_seen": "2026-12-20"
  },
  {
   "company": "Amazon",
-  "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
-  "location": "MY, 15, Kuala Lumpur",
-  "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
+  "title": "Software Development Engineer I FTC",
+  "location": "IN, TS, Hyderabad",
+  "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-20"
+ },
+ {
+  "company": "Amazon",
+  "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+  "location": "US, MA, Boston",
+  "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+  "kind": "Internship",
+  "first_seen": "2026-12-20"
+ },
+ {
+  "company": "Amazon",
+  "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-20"
+ },
+ {
+  "company": "Amazon",
+  "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
+  "location": "US, TX, Austin",
+  "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
   "kind": "Internship",
   "first_seen": "2026-12-20"
  },
@@ -275,7 +299,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -283,7 +307,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -330,6 +354,14 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
+  "location": "Reykjav\u00edk",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+  "kind": "Internship",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "company": "Asana",
+  "title": "Software Engineer Intern",
   "location": "Vancouver, BC",
   "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
   "kind": "Internship",
@@ -340,14 +372,6 @@
   "title": "Software Engineer Intern",
   "location": "Warsaw",
   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
-  "kind": "Internship",
-  "first_seen": "2026-12-11"
- },
- {
-  "company": "Asana",
-  "title": "Software Engineer Intern",
-  "location": "Reykjav\u00edk",
-  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -531,6 +555,22 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
@@ -548,22 +588,6 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
  },
