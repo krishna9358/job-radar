@@ -1,35 +1,107 @@
 [
  {
-  "company": "Netflix",
-  "title": "Software Engineer Intern - Summer 2027",
-  "location": "Los Gatos,California,United States of America",
-  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+  "company": "Salesforce",
+  "title": "Software Engineer Junior \u2014 AI, Automation & Data",
+  "location": "Mexico - Mexico City",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Mexico---Mexico-City/Software-Engineer-Junior---Automation---Reliability_JR364628",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Salesforce",
+  "title": "Data Analyst Interns",
+  "location": "France - Paris",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Oracle",
+  "title": "Cloud Service Centre Site Reliability Developer Intern",
+  "location": "READING, United Kingdom",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354955",
   "kind": "Internship",
-  "first_seen": "2026-12-21"
+  "first_seen": "2026-12-22"
  },
  {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-21"
+  "company": "Oracle",
+  "title": "Cloud Service Centre Site Reliability Developer Intern",
+  "location": "READING, United Kingdom",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354954",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
  },
  {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-21"
+  "company": "Oracle",
+  "title": "Account Cloud Engineer (ACE) Intern",
+  "location": "LONDON, United Kingdom",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354943",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Oracle",
+  "title": "AI Platform & Strategy Intern",
+  "location": "LONDON, United Kingdom",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354944",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
  },
  {
   "company": "Amazon",
-  "title": "Sr. Applied Scientist, International Emerging Stores Payments",
-  "location": "US, WA, Seattle",
-  "url": "https://www.amazon.jobs/en/jobs/10515228/sr-applied-scientist-international-emerging-stores-payments",
+  "title": "Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer Intern, Amazon University Talent Acquisition ",
+  "location": "MX, Zapopan",
+  "url": "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer I FTC",
+  "location": "IN, TS, Hyderabad",
+  "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc",
   "kind": "Entry Level",
-  "first_seen": "2026-12-21"
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "SDE I Intern, Amazon University Talent Acquisition",
+  "location": "IN, KA, Bengaluru",
+  "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+  "location": "US, MA, Boston",
+  "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
+  "location": "US, TX, Austin",
+  "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-22"
  },
  {
   "company": "Amazon",
@@ -45,30 +117,6 @@
   "location": "LU, Luxembourg",
   "url": "https://www.amazon.jobs/en/jobs/10593520/software-development-engineer-2027",
   "kind": "Entry Level",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer Intern, Amazon University Talent Acquisition ",
-  "location": "MX, DIF, Mexico City",
-  "url": "https://www.amazon.jobs/en/jobs/10574925/software-development-engineer-intern-amazon-university-talent-acquisition",
-  "kind": "Internship",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Amazon",
-  "title": "Operations Engineering Intern -  12 months, start date Q2 2027 ",
-  "location": "GB, London",
-  "url": "https://www.amazon.jobs/en/jobs/10541452/operations-engineering-intern-12-months-start-date-q2-2027",
-  "kind": "Internship",
-  "first_seen": "2026-12-21"
- },
- {
-  "company": "Amazon",
-  "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
-  "location": "MY, 15, Kuala Lumpur",
-  "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
-  "kind": "Internship",
   "first_seen": "2026-12-21"
  },
  {
@@ -251,7 +299,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -259,7 +307,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -314,16 +362,16 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Reykjav\u00edk",
-  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+  "location": "Vancouver, BC",
+  "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Vancouver, BC",
-  "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
+  "location": "Reykjav\u00edk",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -499,6 +547,22 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
@@ -516,22 +580,6 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
  },
@@ -914,16 +962,16 @@
  {
   "company": "Amazon",
   "title": "Software Development Engineer - 2027",
-  "location": "IL, Haifa",
-  "url": "https://www.amazon.jobs/en/jobs/10595319/software-development-engineer-2027",
+  "location": "IL, Tel Aviv",
+  "url": "https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027",
   "kind": "Entry Level",
   "first_seen": "2026-11-03"
  },
  {
   "company": "Amazon",
   "title": "Software Development Engineer - 2027",
-  "location": "IL, Tel Aviv",
-  "url": "https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027",
+  "location": "IL, Haifa",
+  "url": "https://www.amazon.jobs/en/jobs/10595319/software-development-engineer-2027",
   "kind": "Entry Level",
   "first_seen": "2026-11-03"
  },
@@ -946,16 +994,16 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "kind": "Internship",
   "first_seen": "2026-10-30"
  },
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "kind": "Internship",
   "first_seen": "2026-10-30"
  },
@@ -982,14 +1030,6 @@
   "url": "https://www.amazon.jobs/en/jobs/10592140/amazon-intern-program-2027-data-analytics",
   "kind": "Internship",
   "first_seen": "2026-10-30"
- },
- {
-  "company": "Amazon",
-  "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
-  "location": "US, TX, Austin",
-  "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-  "kind": "Internship",
-  "first_seen": "2026-10-29"
  },
  {
   "company": "Amazon",
@@ -1696,14 +1736,6 @@
   "first_seen": "2026-09-14"
  },
  {
-  "company": "Amazon",
-  "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
-  "location": "CA, ON, Toronto",
-  "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
-  "kind": "Internship",
-  "first_seen": "2026-09-12"
- },
- {
   "company": "Lyft",
   "title": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
   "location": "Toronto, Canada",
@@ -1738,16 +1770,16 @@
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+  "location": "New York, NY",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "New York, NY",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
@@ -1792,14 +1824,6 @@
   "first_seen": "2026-09-09"
  },
  {
-  "company": "Coinbase",
-  "title": "Analytics Engineer Intern",
-  "location": "Hybrid - New York, NY",
-  "url": "https://www.coinbase.com/careers/positions/8175471?gh_jid=8175471",
-  "kind": "Internship",
-  "first_seen": "2026-09-09"
- },
- {
   "company": "ClickHouse",
   "title": "Release Engineer - Data Plane Internal Tooling and Productivity",
   "location": "United Kingdom",
@@ -1818,16 +1842,16 @@
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Madrid, Spain",
-  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+  "location": "Paris, France",
+  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Paris, France",
-  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+  "location": "Madrid, Spain",
+  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
@@ -1850,6 +1874,14 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+  "kind": "New Grad",
+  "first_seen": "2026-09-01"
+ },
+ {
+  "company": "Stripe",
+  "title": "Software Engineer, New Grad",
   "location": "Toronto",
   "url": "https://stripe.com/jobs/search?gh_jid=8157838",
   "kind": "New Grad",
@@ -1860,14 +1892,6 @@
   "title": "Software Engineer, New Grad",
   "location": "Bucharest",
   "url": "https://stripe.com/jobs/search?gh_jid=8130922",
-  "kind": "New Grad",
-  "first_seen": "2026-09-01"
- },
- {
-  "company": "Stripe",
-  "title": "Software Engineer, New Grad",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130881",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
