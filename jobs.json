@@ -8,10 +8,10 @@
   "first_seen": "2026-12-22"
  },
  {
-  "company": "Salesforce",
-  "title": "Data Analyst Interns",
-  "location": "France - Paris",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/France---Paris/Data-Analyst-Interns_JR372193",
+  "company": "Oracle",
+  "title": "Support Engineer 1",
+  "location": "United States",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/346396",
   "kind": "Entry Level",
   "first_seen": "2026-12-22"
  },
@@ -49,9 +49,17 @@
  },
  {
   "company": "Amazon",
-  "title": "Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
-  "location": "US, MA, North Reading",
-  "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
+  "title": "Sr. Applied Scientist, International Emerging Stores Payments",
+  "location": "US, WA, Seattle",
+  "url": "https://www.amazon.jobs/en/jobs/10515228/sr-applied-scientist-international-emerging-stores-payments",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer Intern, Amazon University Talent Acquisition ",
+  "location": "BR, SP, Sao Paulo",
+  "url": "https://www.amazon.jobs/en/jobs/10590270/software-development-engineer-intern-amazon-university-talent-acquisition",
   "kind": "Internship",
   "first_seen": "2026-12-22"
  },
@@ -65,17 +73,17 @@
  },
  {
   "company": "Amazon",
-  "title": "Software Development Engineer I FTC",
-  "location": "IN, TS, Hyderabad",
-  "url": "https://www.amazon.jobs/en/jobs/10580010/software-development-engineer-i-ftc",
-  "kind": "Entry Level",
+  "title": "SDE I Intern, Amazon University Talent Acquisition",
+  "location": "IN, KA, Bengaluru",
+  "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+  "kind": "Internship",
   "first_seen": "2026-12-22"
  },
  {
   "company": "Amazon",
-  "title": "SDE I Intern, Amazon University Talent Acquisition",
-  "location": "IN, KA, Bengaluru",
-  "url": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+  "title": "Operations Engineering Intern -  12 months, start date Q2 2027 ",
+  "location": "GB, London",
+  "url": "https://www.amazon.jobs/en/jobs/10541452/operations-engineering-intern-12-months-start-date-q2-2027",
   "kind": "Internship",
   "first_seen": "2026-12-22"
  },
@@ -89,18 +97,34 @@
  },
  {
   "company": "Amazon",
-  "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
-  "location": "US, MA, North Reading",
-  "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
+  "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
+  "location": "CA, ON, Toronto",
+  "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
   "kind": "Internship",
   "first_seen": "2026-12-22"
  },
  {
   "company": "Amazon",
-  "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
+  "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
   "location": "US, TX, Austin",
-  "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
+  "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
   "kind": "Internship",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Amazon",
+  "title": "Applied Scientist I, Prime Video Experiences Technology",
+  "location": "IN, KA, Bengaluru",
+  "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-22"
+ },
+ {
+  "company": "Affirm",
+  "title": "Software Engineer I",
+  "location": "Remote Canada",
+  "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+  "kind": "Entry Level",
   "first_seen": "2026-12-22"
  },
  {
@@ -177,14 +201,6 @@
  },
  {
   "company": "Oracle",
-  "title": "Support Engineer 1",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/343513",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Oracle",
   "title": "Perfil T\u00e9cnico de MKT GTM Specialist \u2013 Junior Developer Relations",
   "location": "CIUDAD DE MEXICO, Mexico",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350324",
@@ -197,14 +213,6 @@
   "location": "US, WA, Seattle",
   "url": "https://www.amazon.jobs/en/jobs/10632128/data-engineer-i-veritas-security-tools-foundation",
   "kind": "Entry Level",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Amazon",
-  "title": "Data Center Infrastructure Engineering Intern, Colocation Regional Engineering",
-  "location": "SG, Singapore",
-  "url": "https://www.amazon.jobs/en/jobs/10507775/data-center-infrastructure-engineering-intern-colocation-regional-engineering",
-  "kind": "Internship",
   "first_seen": "2026-12-17"
  },
  {
@@ -299,7 +307,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -307,7 +315,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -317,14 +325,6 @@
   "location": "CH, Zurich",
   "url": "https://www.amazon.jobs/en/jobs/10627868/electronics-engineer-intern-rivr",
   "kind": "Internship",
-  "first_seen": "2026-12-15"
- },
- {
-  "company": "Amazon",
-  "title": "Applied Scientist I, Print On Demand Science",
-  "location": "IN, KA, Bengaluru",
-  "url": "https://www.amazon.jobs/en/jobs/10618216/applied-scientist-i-print-on-demand-science",
-  "kind": "Entry Level",
   "first_seen": "2026-12-15"
  },
  {
@@ -354,8 +354,8 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Warsaw",
-  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+  "location": "Reykjav\u00edk",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -370,8 +370,8 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Reykjav\u00edk",
-  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+  "location": "Warsaw",
+  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -547,22 +547,6 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
@@ -580,6 +564,22 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
  },
@@ -785,14 +785,6 @@
  },
  {
   "company": "Amazon",
-  "title": "Applied Scientist Intern - VLA and DATA, RIVR ",
-  "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10600919/applied-scientist-intern-vla-and-data-rivr",
-  "kind": "Internship",
-  "first_seen": "2026-11-10"
- },
- {
-  "company": "Amazon",
   "title": "2027 Facilities Coordinator Intern, Reliability Maintenance Engineering",
   "location": "SA, Riyadh",
   "url": "https://www.amazon.jobs/en/jobs/10600865/2027-facilities-coordinator-intern-reliability-maintenance-engineering",
@@ -962,16 +954,16 @@
  {
   "company": "Amazon",
   "title": "Software Development Engineer - 2027",
-  "location": "IL, Tel Aviv",
-  "url": "https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027",
+  "location": "IL, Haifa",
+  "url": "https://www.amazon.jobs/en/jobs/10595319/software-development-engineer-2027",
   "kind": "Entry Level",
   "first_seen": "2026-11-03"
  },
  {
   "company": "Amazon",
   "title": "Software Development Engineer - 2027",
-  "location": "IL, Haifa",
-  "url": "https://www.amazon.jobs/en/jobs/10595319/software-development-engineer-2027",
+  "location": "IL, Tel Aviv",
+  "url": "https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027",
   "kind": "Entry Level",
   "first_seen": "2026-11-03"
  },
