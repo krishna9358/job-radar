@@ -1,14 +1,6 @@
 [
  {
   "company": "Oracle",
-  "title": "Support Engineer 1",
-  "location": "BENGALURU, KARNATAKA, India",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354751",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-25"
- },
- {
-  "company": "Oracle",
   "title": "Junior Application Software Engineer",
   "location": "BRNO, Czech Republic",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353649",
@@ -49,17 +41,9 @@
  },
  {
   "company": "Amazon",
-  "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
-  "location": "CA, ON, Toronto",
-  "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
-  "kind": "Internship",
-  "first_seen": "2026-12-25"
- },
- {
-  "company": "Amazon",
-  "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
-  "location": "US, TX, Austin",
-  "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
+  "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
+  "location": "IL, Tel Aviv",
+  "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
   "kind": "Internship",
   "first_seen": "2026-12-25"
  },
@@ -122,16 +106,16 @@
  {
   "company": "MongoDB",
   "title": "Associate Technical Services Engineer, Cloud",
-  "location": "Gurugram",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
+  "location": "Bengaluru",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
   "kind": "Entry Level",
   "first_seen": "2026-12-23"
  },
  {
   "company": "MongoDB",
   "title": "Associate Technical Services Engineer, Cloud",
-  "location": "Bengaluru",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
+  "location": "Gurugram",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
   "kind": "Entry Level",
   "first_seen": "2026-12-23"
  },
@@ -379,7 +363,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -387,7 +371,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -434,16 +418,16 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Warsaw",
-  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+  "location": "Reykjav\u00edk",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Reykjav\u00edk",
-  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+  "location": "Warsaw",
+  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -619,6 +603,22 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
@@ -636,22 +636,6 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
  },
@@ -1058,16 +1042,16 @@
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
+  "location": "San Francisco, New York City, Seattle",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
   "kind": "Internship",
   "first_seen": "2026-10-30"
  },
  {
   "company": "Stripe",
   "title": "Master's Machine Learning Engineer, Intern",
-  "location": "San Francisco, New York City, Seattle",
-  "url": "https://stripe.com/jobs/search?gh_jid=8333074",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8333122",
   "kind": "Internship",
   "first_seen": "2026-10-30"
  },
