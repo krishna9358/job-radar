@@ -1,19 +1,27 @@
 [
  {
+  "company": "Amazon",
+  "title": "Software Development Engineer, Alexa International",
+  "location": "US, WA, Bellevue",
+  "url": "https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "company": "Amazon",
+  "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
+  "location": "CA, ON, Toronto",
+  "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-29"
+ },
+ {
   "company": "Oracle",
   "title": "Application Software Engineer 1",
   "location": "India",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354416",
   "kind": "Entry Level",
   "first_seen": "2026-12-28"
- },
- {
-  "company": "Amazon",
-  "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-  "location": "IL, Tel Aviv",
-  "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
-  "kind": "Internship",
-  "first_seen": "2026-12-27"
  },
  {
   "company": "Salesforce",
@@ -117,22 +125,6 @@
   "location": "United States",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/346396",
   "kind": "Entry Level",
-  "first_seen": "2026-12-22"
- },
- {
-  "company": "Oracle",
-  "title": "Cloud Service Centre Site Reliability Developer Intern",
-  "location": "READING, United Kingdom",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354955",
-  "kind": "Internship",
-  "first_seen": "2026-12-22"
- },
- {
-  "company": "Oracle",
-  "title": "Cloud Service Centre Site Reliability Developer Intern",
-  "location": "READING, United Kingdom",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354954",
-  "kind": "Internship",
   "first_seen": "2026-12-22"
  },
  {
@@ -962,16 +954,16 @@
  {
   "company": "Amazon",
   "title": "Software Development Engineer - 2027",
-  "location": "IL, Tel Aviv",
-  "url": "https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027",
+  "location": "IL, Haifa",
+  "url": "https://www.amazon.jobs/en/jobs/10595319/software-development-engineer-2027",
   "kind": "Entry Level",
   "first_seen": "2026-11-03"
  },
  {
   "company": "Amazon",
   "title": "Software Development Engineer - 2027",
-  "location": "IL, Haifa",
-  "url": "https://www.amazon.jobs/en/jobs/10595319/software-development-engineer-2027",
+  "location": "IL, Tel Aviv",
+  "url": "https://www.amazon.jobs/en/jobs/10595320/software-development-engineer-2027",
   "kind": "Entry Level",
   "first_seen": "2026-11-03"
  },
@@ -1762,16 +1754,16 @@
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+  "location": "New York, NY",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "New York, NY",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
@@ -1826,16 +1818,16 @@
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Paris, France",
-  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+  "location": "Madrid, Spain",
+  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Madrid, Spain",
-  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+  "location": "Paris, France",
+  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
@@ -1858,16 +1850,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130881",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
