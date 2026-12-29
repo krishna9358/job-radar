@@ -9,9 +9,25 @@
  },
  {
   "company": "Amazon",
+  "title": "Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10529525/software-development-engineer-intern-co-op-robotics-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "company": "Amazon",
   "title": "Software Development Engineer Intern, Amazon University Talent Acquisition ",
-  "location": "MX, DIF, Mexico City",
-  "url": "https://www.amazon.jobs/en/jobs/10574925/software-development-engineer-intern-amazon-university-talent-acquisition",
+  "location": "MX, Zapopan",
+  "url": "https://www.amazon.jobs/en/jobs/10574927/software-development-engineer-intern-amazon-university-talent-acquisition",
+  "kind": "Internship",
+  "first_seen": "2026-12-29"
+ },
+ {
+  "company": "Amazon",
+  "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+  "location": "US, MA, Boston",
+  "url": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
   "kind": "Internship",
   "first_seen": "2026-12-29"
  },
@@ -25,9 +41,9 @@
  },
  {
   "company": "Amazon",
-  "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
-  "location": "CA, ON, Toronto",
-  "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+  "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
   "kind": "Internship",
   "first_seen": "2026-12-29"
  },
@@ -41,14 +57,6 @@
  },
  {
   "company": "Amazon",
-  "title": "Data Engineer I, Workplace Health and Safety (WHS)",
-  "location": "US, WA, Bellevue",
-  "url": "https://www.amazon.jobs/en/jobs/10638334/data-engineer-i-workplace-health-and-safety-whs",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-29"
- },
- {
-  "company": "Amazon",
   "title": "Data Engineer I, Data Engineer RBS",
   "location": "IN, KA, Bengaluru",
   "url": "https://www.amazon.jobs/en/jobs/10638403/data-engineer-i-data-engineer-rbs",
@@ -57,25 +65,9 @@
  },
  {
   "company": "Amazon",
-  "title": "Data Center Infrastructure Engineer Intern, Summer 2027 - Midwest / Southeast",
+  "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
   "location": "US, TX, Austin",
-  "url": "https://www.amazon.jobs/en/jobs/10593054/data-center-infrastructure-engineer-intern-summer-2027-midwest-southeast",
-  "kind": "Internship",
-  "first_seen": "2026-12-29"
- },
- {
-  "company": "Amazon",
-  "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
-  "location": "MY, 15, Kuala Lumpur",
-  "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
-  "kind": "Internship",
-  "first_seen": "2026-12-29"
- },
- {
-  "company": "Amazon",
-  "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-  "location": "IL, Tel Aviv",
-  "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
+  "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
   "kind": "Internship",
   "first_seen": "2026-12-29"
  },
@@ -339,7 +331,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -347,7 +339,7 @@
   "company": "Amazon",
   "title": "Mechanical Engineer Intern, RIVR",
   "location": "CH, Zurich",
-  "url": "https://www.amazon.jobs/en/jobs/10627869/mechanical-engineer-intern-rivr",
+  "url": "https://www.amazon.jobs/en/jobs/10627870/mechanical-engineer-intern-rivr",
   "kind": "Internship",
   "first_seen": "2026-12-15"
  },
@@ -376,14 +368,6 @@
   "first_seen": "2026-12-12"
  },
  {
-  "company": "Salesforce",
-  "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-  "location": "2 Locations",
-  "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
-  "kind": "Internship",
-  "first_seen": "2026-12-11"
- },
- {
   "company": "Asana",
   "title": "Software Engineer Intern",
   "location": "Vancouver, BC",
@@ -394,16 +378,16 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Warsaw",
-  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+  "location": "Reykjav\u00edk",
+  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Reykjav\u00edk",
-  "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
+  "location": "Warsaw",
+  "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -467,14 +451,6 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-09"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
@@ -492,6 +468,14 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-09"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
  },
@@ -571,6 +555,22 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-04"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
@@ -588,22 +588,6 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-04"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-04"
  },
@@ -1241,7 +1225,7 @@
  },
  {
   "company": "Amazon",
-  "title": "Industrial Design Engineer Intern , Summer 2027",
+  "title": "Industrial Design Engineer Intern, Summer 2027",
   "location": "US, WA, Bellevue",
   "url": "https://www.amazon.jobs/en/jobs/10584122/industrial-design-engineer-intern-summer-2027",
   "kind": "Internship",
@@ -1882,16 +1866,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Bucharest",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130922",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+  "location": "Bucharest",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130922",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
