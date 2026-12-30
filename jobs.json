@@ -16,11 +16,75 @@
   "first_seen": "2026-12-30"
  },
  {
-  "company": "Amazon",
-  "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
-  "location": "MY, 15, Kuala Lumpur",
-  "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
+  "company": "Match Group",
+  "title": "iOS Engineer Intern",
+  "location": "Los Angeles, California",
+  "url": "https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef",
   "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Match Group",
+  "title": "Machine Learning Engineer Intern",
+  "location": "Palo Alto, California",
+  "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Match Group",
+  "title": "Data Scientist Intern",
+  "location": "San Francisco, California",
+  "url": "https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Match Group",
+  "title": "Data Science Internship",
+  "location": "Ghent, Belgium",
+  "url": "https://jobs.lever.co/matchgroup/72a9642b-a289-4c49-bc9b-53880c1dc870",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Match Group",
+  "title": "Backend Engineer Intern",
+  "location": "Palo Alto, California",
+  "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Match Group",
+  "title": "Android Engineer Intern",
+  "location": "Los Angeles, California",
+  "url": "https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Databricks",
+  "title": "AI FDE (Forward Deployed Engineer) - New Grad (2027)",
+  "location": "New York City, New York; San Francisco, California",
+  "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+  "kind": "New Grad",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Amazon",
+  "title": "Systems Development Engineer Intern, (US) 2027",
+  "location": "US, WA, Bellevue",
+  "url": "https://www.amazon.jobs/en/jobs/10573984/systems-development-engineer-intern-us-2027",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer I",
+  "location": "US, WA, Seattle",
+  "url": "https://www.amazon.jobs/en/jobs/10595517/software-development-engineer-i",
+  "kind": "Entry Level",
   "first_seen": "2026-12-30"
  },
  {
@@ -28,6 +92,14 @@
   "title": "Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware",
   "location": "TW, TPE, Taipei",
   "url": "https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Amazon",
+  "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
+  "location": "IL, Tel Aviv",
+  "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
   "kind": "Internship",
   "first_seen": "2026-12-30"
  },
@@ -475,14 +547,6 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-09"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
@@ -500,6 +564,14 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-09"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
  },
@@ -1722,16 +1794,16 @@
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "New York, NY",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
+  "location": "San Francisco, CA",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
  {
   "company": "Lyft",
   "title": "Data Science Intern, Algorithms (Summer 2027 - SF/NYC)",
-  "location": "San Francisco, CA",
-  "url": "https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002",
+  "location": "New York, NY",
+  "url": "https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002",
   "kind": "Internship",
   "first_seen": "2026-09-11"
  },
@@ -1818,16 +1890,16 @@
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Dublin",
-  "url": "https://stripe.com/jobs/search?gh_jid=8130881",
+  "location": "Toronto",
+  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
  {
   "company": "Stripe",
   "title": "Software Engineer, New Grad",
-  "location": "Toronto",
-  "url": "https://stripe.com/jobs/search?gh_jid=8157838",
+  "location": "Dublin",
+  "url": "https://stripe.com/jobs/search?gh_jid=8130881",
   "kind": "New Grad",
   "first_seen": "2026-09-01"
  },
