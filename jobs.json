@@ -1,14 +1,6 @@
 [
  {
   "company": "Oracle",
-  "title": "Support Engineer 1",
-  "location": "BUCHAREST, Romania",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354790",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-30"
- },
- {
-  "company": "Oracle",
   "title": "Cloud Service Centre Site Reliability Developer Intern",
   "location": "READING, United Kingdom",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354955",
@@ -24,27 +16,19 @@
   "first_seen": "2026-12-30"
  },
  {
-  "company": "Netflix",
-  "title": "Software Engineer Intern - Summer 2027",
-  "location": "Los Gatos,California,United States of America",
-  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+  "company": "Amazon",
+  "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
+  "location": "MY, 15, Kuala Lumpur",
+  "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations",
   "kind": "Internship",
   "first_seen": "2026-12-30"
  },
  {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-30"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
-  "kind": "Entry Level",
+  "company": "Amazon",
+  "title": "Acoustic Engineer Intern (Audio AI) - Taiwan, Ring Hardware",
+  "location": "TW, TPE, Taipei",
+  "url": "https://www.amazon.jobs/en/jobs/10639143/acoustic-engineer-intern-audio-ai-taiwan-ring-hardware",
+  "kind": "Internship",
   "first_seen": "2026-12-30"
  },
  {
@@ -310,14 +294,6 @@
   "url": "https://www.amazon.jobs/en/jobs/10588762/2027-software-dev-engineer-intern-machine-learning-uk",
   "kind": "Internship",
   "first_seen": "2026-12-17"
- },
- {
-  "company": "Samsara",
-  "title": "Software Engineering Internship - London",
-  "location": "London - UK2",
-  "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
-  "kind": "Internship",
-  "first_seen": "2026-12-16"
  },
  {
   "company": "Rubrik",
@@ -896,54 +872,6 @@
   "first_seen": "2026-11-06"
  },
  {
-  "company": "Match Group",
-  "title": "iOS Engineer Intern",
-  "location": "Los Angeles, California",
-  "url": "https://jobs.lever.co/matchgroup/cda906dd-c02a-4bbc-b533-1636d58958ef",
-  "kind": "Internship",
-  "first_seen": "2026-11-06"
- },
- {
-  "company": "Match Group",
-  "title": "Machine Learning Engineer Intern",
-  "location": "Palo Alto, California",
-  "url": "https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72",
-  "kind": "Internship",
-  "first_seen": "2026-11-06"
- },
- {
-  "company": "Match Group",
-  "title": "Data Scientist Intern",
-  "location": "San Francisco, California",
-  "url": "https://jobs.lever.co/matchgroup/573621f6-9931-4e39-840a-1d04171be2ff",
-  "kind": "Internship",
-  "first_seen": "2026-11-06"
- },
- {
-  "company": "Match Group",
-  "title": "Data Science Internship",
-  "location": "Ghent, Belgium",
-  "url": "https://jobs.lever.co/matchgroup/72a9642b-a289-4c49-bc9b-53880c1dc870",
-  "kind": "Internship",
-  "first_seen": "2026-11-06"
- },
- {
-  "company": "Match Group",
-  "title": "Backend Engineer Intern",
-  "location": "Palo Alto, California",
-  "url": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3",
-  "kind": "Internship",
-  "first_seen": "2026-11-06"
- },
- {
-  "company": "Match Group",
-  "title": "Android Engineer Intern",
-  "location": "Los Angeles, California",
-  "url": "https://jobs.lever.co/matchgroup/f0e29495-4dd2-4bc5-9ceb-31d36f0b5a9d",
-  "kind": "Internship",
-  "first_seen": "2026-11-06"
- },
- {
   "company": "Amazon",
   "title": "Cloud Hardware Dev Engineer Intern",
   "location": "TW, Hsinchu",
@@ -972,14 +900,6 @@
   "title": "Software Engineer, Internship - Sovereign AI Systems",
   "location": "New York, NY",
   "url": "https://jobs.lever.co/palantir/cd64bcd4-50bb-4aeb-a135-4e0487ffd312",
-  "kind": "Internship",
-  "first_seen": "2026-11-05"
- },
- {
-  "company": "Amazon",
-  "title": "Project Engineer Intern",
-  "location": "SG, Singapore",
-  "url": "https://www.amazon.jobs/en/jobs/10597425/project-engineer-intern",
   "kind": "Internship",
   "first_seen": "2026-11-05"
  },
@@ -1124,14 +1044,6 @@
   "title": "Network Development Engineer Intern, 2027 Summer",
   "location": "US, WA, Seattle",
   "url": "https://www.amazon.jobs/en/jobs/10590368/network-development-engineer-intern-2027-summer",
-  "kind": "Internship",
-  "first_seen": "2026-10-27"
- },
- {
-  "company": "Amazon",
-  "title": "Field Engineer Intern, Fielding Engineering",
-  "location": "SG, Singapore",
-  "url": "https://www.amazon.jobs/en/jobs/10589523/field-engineer-intern-fielding-engineering",
   "kind": "Internship",
   "first_seen": "2026-10-27"
  },
@@ -1874,16 +1786,16 @@
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Paris, France",
-  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
+  "location": "Madrid, Spain",
+  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
  {
   "company": "Datadog",
   "title": "Software Engineering Intern",
-  "location": "Madrid, Spain",
-  "url": "https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161",
+  "location": "Paris, France",
+  "url": "https://careers.datadoghq.com/detail/8114186/?gh_jid=8114186",
   "kind": "Internship",
   "first_seen": "2026-09-08"
  },
