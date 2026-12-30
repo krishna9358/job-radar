@@ -1,5 +1,53 @@
 [
  {
+  "company": "Oracle",
+  "title": "Support Engineer 1",
+  "location": "BUCHAREST, Romania",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354790",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Oracle",
+  "title": "Cloud Service Centre Site Reliability Developer Intern",
+  "location": "READING, United Kingdom",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354955",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Oracle",
+  "title": "Cloud Service Centre Site Reliability Developer Intern",
+  "location": "READING, United Kingdom",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354954",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Netflix",
+  "title": "Software Engineer Intern - Summer 2027",
+  "location": "Los Gatos,California,United States of America",
+  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+  "kind": "Internship",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Netflix",
+  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
+  "location": "Vancouver,Canada",
+  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-30"
+ },
+ {
+  "company": "Netflix",
+  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
+  "location": "Vancouver,Canada",
+  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-30"
+ },
+ {
   "company": "Amazon",
   "title": "Software Development Engineer, Alexa International",
   "location": "US, WA, Bellevue",
@@ -451,6 +499,14 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-09"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
@@ -468,14 +524,6 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-09"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
  },
