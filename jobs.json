@@ -1,5 +1,21 @@
 [
  {
+  "company": "Samsara",
+  "title": "Software Engineering Internship - London",
+  "location": "London - UK2",
+  "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
+  "kind": "Internship",
+  "first_seen": "2026-12-31"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Development Engineer, ROBOTICS -  2027",
+  "location": "US, TX, Austin",
+  "url": "https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
+  "kind": "Entry Level",
+  "first_seen": "2026-12-31"
+ },
+ {
   "company": "Oracle",
   "title": "Cloud Service Centre Site Reliability Developer Intern",
   "location": "READING, United Kingdom",
@@ -97,14 +113,6 @@
  },
  {
   "company": "Amazon",
-  "title": "2027 Software Dev Engineer Intern - Tel-Aviv, Israel",
-  "location": "IL, Tel Aviv",
-  "url": "https://www.amazon.jobs/en/jobs/10592104/2027-software-dev-engineer-intern-tel-aviv-israel",
-  "kind": "Internship",
-  "first_seen": "2026-12-30"
- },
- {
-  "company": "Amazon",
   "title": "Software Development Engineer, Alexa International",
   "location": "US, WA, Bellevue",
   "url": "https://www.amazon.jobs/en/jobs/10633775/software-development-engineer-alexa-international",
@@ -174,14 +182,6 @@
   "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
   "kind": "Internship",
   "first_seen": "2026-12-29"
- },
- {
-  "company": "Oracle",
-  "title": "Application Software Engineer 1",
-  "location": "India",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/354416",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-28"
  },
  {
   "company": "Salesforce",
@@ -273,14 +273,6 @@
  },
  {
   "company": "Amazon",
-  "title": "Applied Scientist I, Prime Video Experiences Technology",
-  "location": "IN, KA, Bengaluru",
-  "url": "https://www.amazon.jobs/en/jobs/10635078/applied-scientist-i-prime-video-experiences-technology",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-22"
- },
- {
-  "company": "Amazon",
   "title": "Software Development Engineer \u2013 2027",
   "location": "LU, Luxembourg",
   "url": "https://www.amazon.jobs/en/jobs/10593520/software-development-engineer-2027",
@@ -332,14 +324,6 @@
   "title": "Vaga Afirmativa para Pessoas com Defici\u00eancia (PcD) - Associate Demo Engineer",
   "location": "Brazil - Sao Paulo",
   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Brazil---Sao-Paulo/Associate-Demo-Engineer---Vaga-Exclusiva-para-Pessoas-com-Deficincia--PCD-_JR373098",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-17"
- },
- {
-  "company": "Oracle",
-  "title": "Perfil T\u00e9cnico de MKT GTM Specialist \u2013 Junior Developer Relations",
-  "location": "CIUDAD DE MEXICO, Mexico",
-  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/350324",
   "kind": "Entry Level",
   "first_seen": "2026-12-17"
  },
@@ -466,14 +450,6 @@
  {
   "company": "Asana",
   "title": "Software Engineer Intern",
-  "location": "Vancouver, BC",
-  "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
-  "kind": "Internship",
-  "first_seen": "2026-12-11"
- },
- {
-  "company": "Asana",
-  "title": "Software Engineer Intern",
   "location": "Reykjav\u00edk",
   "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434",
   "kind": "Internship",
@@ -484,6 +460,14 @@
   "title": "Software Engineer Intern",
   "location": "Warsaw",
   "url": "https://www.asana.com/jobs/apply/8443383?gh_jid=8443383",
+  "kind": "Internship",
+  "first_seen": "2026-12-11"
+ },
+ {
+  "company": "Asana",
+  "title": "Software Engineer Intern",
+  "location": "Vancouver, BC",
+  "url": "https://www.asana.com/jobs/apply/8443370?gh_jid=8443370",
   "kind": "Internship",
   "first_seen": "2026-12-11"
  },
@@ -547,6 +531,14 @@
   "company": "Amazon",
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
+  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
+  "kind": "Internship",
+  "first_seen": "2026-12-09"
+ },
+ {
+  "company": "Amazon",
+  "title": "Software Engineering Intern",
+  "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622148/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
@@ -564,14 +556,6 @@
   "title": "Software Engineering Intern",
   "location": "US, CA, San Francisco",
   "url": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
-  "kind": "Internship",
-  "first_seen": "2026-12-09"
- },
- {
-  "company": "Amazon",
-  "title": "Software Engineering Intern",
-  "location": "US, CA, San Francisco",
-  "url": "https://www.amazon.jobs/en/jobs/10622153/software-engineering-intern",
   "kind": "Internship",
   "first_seen": "2026-12-09"
  },
