@@ -8,30 +8,6 @@
   "first_seen": "2026-12-31"
  },
  {
-  "company": "Netflix",
-  "title": "Software Engineer Intern - Summer 2027",
-  "location": "Los Gatos,California,United States of America",
-  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
-  "kind": "Internship",
-  "first_seen": "2026-12-31"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-31"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
-  "kind": "Entry Level",
-  "first_seen": "2026-12-31"
- },
- {
   "company": "Amazon",
   "title": "Software Development Engineer, ROBOTICS -  2027",
   "location": "US, TX, Austin",
@@ -234,16 +210,16 @@
  {
   "company": "MongoDB",
   "title": "Associate Technical Services Engineer, Cloud",
-  "location": "Bengaluru",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
+  "location": "Gurugram",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
   "kind": "Entry Level",
   "first_seen": "2026-12-23"
  },
  {
   "company": "MongoDB",
   "title": "Associate Technical Services Engineer, Cloud",
-  "location": "Gurugram",
-  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511228",
+  "location": "Bengaluru",
+  "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249",
   "kind": "Entry Level",
   "first_seen": "2026-12-23"
  },
