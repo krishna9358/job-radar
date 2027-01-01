@@ -1,5 +1,37 @@
 [
  {
+  "company": "Oracle",
+  "title": "Support Engineer 1",
+  "location": "Ireland",
+  "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355311",
+  "kind": "Entry Level",
+  "first_seen": "2027-01-01"
+ },
+ {
+  "company": "Netflix",
+  "title": "Software Engineer Intern - Summer 2027",
+  "location": "Los Gatos,California,United States of America",
+  "url": "https://explore.jobs.netflix.net/careers/job/790318904468",
+  "kind": "Internship",
+  "first_seen": "2027-01-01"
+ },
+ {
+  "company": "Netflix",
+  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
+  "location": "Vancouver,Canada",
+  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
+  "kind": "Entry Level",
+  "first_seen": "2027-01-01"
+ },
+ {
+  "company": "Netflix",
+  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
+  "location": "Vancouver,Canada",
+  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
+  "kind": "Entry Level",
+  "first_seen": "2027-01-01"
+ },
+ {
   "company": "Samsara",
   "title": "Software Engineering Internship - London",
   "location": "London - UK2",
@@ -742,14 +774,6 @@
   "url": "https://www.amazon.jobs/en/jobs/10618656/class-of-2029-internship-operations-engineer-intern",
   "kind": "Internship",
   "first_seen": "2026-12-03"
- },
- {
-  "company": "Robinhood",
-  "title": "Software Engineering Intern, iOS (Summer 2027)",
-  "location": "Menlo Park, CA",
-  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
-  "kind": "Internship",
-  "first_seen": "2026-12-02"
  },
  {
   "company": "Amazon",
