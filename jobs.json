@@ -1,25 +1,17 @@
 [
  {
+  "company": "Amazon",
+  "title": "Applied Scientist, Mobile Manipulation Robotics (I/O)",
+  "location": "US, MA, North Reading",
+  "url": "https://www.amazon.jobs/en/jobs/10594933/applied-scientist-mobile-manipulation-robotics-i-o",
+  "kind": "Entry Level",
+  "first_seen": "2027-01-02"
+ },
+ {
   "company": "Oracle",
   "title": "Support Engineer 1",
   "location": "Ireland",
   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355311",
-  "kind": "Entry Level",
-  "first_seen": "2027-01-01"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Front End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790316431938",
-  "kind": "Entry Level",
-  "first_seen": "2027-01-01"
- },
- {
-  "company": "Netflix",
-  "title": "Associate Technical Supervisor (Back-End) - Netflix Animation Studios",
-  "location": "Vancouver,Canada",
-  "url": "https://explore.jobs.netflix.net/careers/job/790315043614",
   "kind": "Entry Level",
   "first_seen": "2027-01-01"
  },
@@ -29,14 +21,6 @@
   "location": "London - UK2",
   "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093",
   "kind": "Internship",
-  "first_seen": "2026-12-31"
- },
- {
-  "company": "Amazon",
-  "title": "Software Development Engineer, ROBOTICS -  2027",
-  "location": "US, TX, Austin",
-  "url": "https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
-  "kind": "Entry Level",
   "first_seen": "2026-12-31"
  },
  {
